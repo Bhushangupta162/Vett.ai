@@ -113,7 +113,7 @@ import { Router } from '@angular/router';
             <div class="footer">
                 <div class="logo">
                     <i class="fas fa-robot"></i>
-                    HireAI
+                    Vett.AI
                 </div>
                 <div class="social-links">
                     <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
